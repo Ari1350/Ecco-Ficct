@@ -1,305 +1,160 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ebf5f3; 
+    color: #3e4e46; 
+    line-height: 1.6;
+}
 
-        /* --- VARIABLES DE DISEÑO (Temática Robot Verde Tecnológico) --- */
-        :root {
-            --verde-cyber: #00ff66;
-            --verde-oscuro: #0a2f1d;
-            --fondo-oscuro: #0b110e;
-            --fondo-tarjeta: #141e19;
-            --blanco: #ffffff;
-            --gris-texto: #b3c5be;
-            --azul-reciclaje: #0072ce;
-            --amarillo-reciclaje: #ffd100;
-            --gris-reciclaje: #2d3130;
-        }
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
 
-        /* --- ESTILOS GENERALES --- */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            scroll-behavior: smooth;
-        }
+.hero {
+    background: linear-gradient(135deg, #e3f2fd 0%, #e8f5e9 100%); 
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid #a5d6a7; 
+}
 
-        body {
-            background-color: var(--fondo-oscuro);
-            color: var(--blanco);
-            line-height: 1.6;
-        }
+.hero h1 {
+    font-size: 2.8rem;
+    margin: 10px 0 5px 0;
+    color: #2e7d32; 
+}
 
-        .contenedor {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 0;
-        }
+.hero h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #455a64;
+    margin: 5px 0;
+}
 
-        h2 {
-            font-size: 2.5rem;
-            text-align: center;
-            margin-bottom: 40px;
-            color: var(--verde-cyber);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
+.hero-contenedor-logo {
+    margin-bottom: 10px;
+}
 
-        /* --- SECCIÓN HERO (INICIO) --- */
-        .hero {
-            min-height: 100vh;
-            background: linear-gradient(135deg, rgba(10, 47, 29, 0.9) 0%, rgba(11, 17, 14, 0.95) 100%), 
-                        radial-gradient(circle, var(--verde-cyber) 1px, transparent 1px);
-            background-size: 100% 100%, 40px 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 20px;
-            border-bottom: 3px solid var(--verde-cyber);
-        }
+.logo-robot {
+    width: 150px; 
+    height: auto;
+    border-radius: 50%; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    background-color: white;
+    padding: 5px;
+}
 
-        .hero-contenido {
-            max-width: 800px;
-        }
+.seccion {
+    background-color: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03); 
+}
 
-        .robot-icono {
-            font-size: 5rem;
-            color: var(--verde-cyber);
-            margin-bottom: 20px;
-            animation: flotar 3s ease-in-out infinite;
-        }
+.seccion h2 {
+    color: #2e7d32;
+    border-bottom: 2px solid #c8e6c9; 
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 1.6rem;
+}
 
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-            line-height: 1.2;
-        }
+.lista-pasos {
+    margin-top: 20px;
+}
 
-        .hero h1 span {
-            color: var(--verde-cyber);
-            text-shadow: 0 0 10px rgba(0, 255, 102, 0.3);
-        }
+.paso {
+    background-color: #f1f8e9; 
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #81c784; 
+}
 
-        .hero p {
-            font-size: 1.2rem;
-            color: var(--gris-texto);
-            margin-bottom: 30px;
-        }
+/* --- TARJETAS DE COLORES DE LOS BASUREROS --- */
+.tarjetas-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
 
-        .btn {
-            display: inline-block;
-            padding: 15px 35px;
-            background-color: var(--verde-cyber);
-            color: var(--fondo-oscuro);
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.1rem;
-            border-radius: 50px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 255, 102, 0.4);
-            border: 2px solid transparent;
-        }
+.tarjeta {
+    padding: 25px 20px;
+    border-radius: 8px;
+    border-top: 6px solid #ccc; 
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
 
-        .btn:hover {
-            background-color: transparent;
-            color: var(--verde-cyber);
-            border-color: var(--verde-cyber);
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(0, 255, 102, 0.6);
-        }
+.tarjeta h3 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
 
-        /* --- SECCIÓN LEY 755 --- */
-        .ley-seccion {
-            background-color: rgba(20, 30, 25, 0.5);
-        }
 
-        .ley-introduccion {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto 50px auto;
-            color: var(--gris-texto);
-            font-size: 1.1rem;
-        }
+.tarjeta.azul {
+    background-color: #f7fbfe;
+    border-top-color: #29b6f6; 
+    color: #0277bd;
+}
+.tarjeta.roja {
+    background-color: #f9f3ec;
+    border-top-color: #f54906;
+    color: #f75616;
+}
+.tarjeta.negra {
+    background-color: #fafafa;
+    border-top-color: #78909c; 
+    color: #37474f;
+}
 
-        .jerarquia-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-        }
+.tarjeta p {
+    color: #546e7a;
+}
 
-        .jerarquia-tarjeta {
-            background-color: var(--fondo-tarjeta);
-            padding: 40px 30px;
-            border-radius: 15px;
-            text-align: center;
-            border: 1px solid rgba(0, 255, 102, 0.1);
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
+/* --- BOTÓN DE LA ENCUESTA --- */
+.encuesta {
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff 0%, #e8f5e9 100%);
+}
 
-        .jerarquia-tarjeta:hover {
-            transform: translateY(-5px);
-            border-color: var(--verde-cyber);
-        }
+.boton {
+    display: inline-block;
+    background-color: #4caf50; 
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px; 
+    margin-top: 15px;
+    box-shadow: 0 3px 6px rgba(76, 175, 80, 0.2);
+    transition: all 0.2s ease;
+}
 
-        .jerarquia-tarjeta i {
-            font-size: 3rem;
-            color: var(--verde-cyber);
-            margin-bottom: 20px;
-        }
+.boton:hover {
+    background-color: #388e3c;
+    transform: translateY(-2px);
+}
 
-        .jerarquia-tarjeta h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-        }
 
-        .jerarquia-tarjeta p {
-            color: var(--gris-texto);
-            font-size: 0.95rem;
-        }
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #37474f; 
+    color: #eceff1;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
 
-        /* --- SECCIÓN COLORES DE RECICLAJE (INTERACTIVA) --- */
-        .colores-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 20px;
-        }
-
-        .basurero-tarjeta {
-            background-color: var(--fondo-tarjeta);
-            border-radius: 20px;
-            overflow: hidden;
-            border: 2px solid transparent;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            position: relative;
-        }
-
-        /* Colores dinámicos por contenedor */
-        .basurero-tarjeta.azul { border-color: rgba(0, 114, 206, 0.3); }
-        .basurero-tarjeta.amarillo { border-color: rgba(255, 209, 0, 0.3); }
-        .basurero-tarjeta.gris { border-color: rgba(80, 80, 80, 0.3); }
-
-        .basurero-tarjeta.azul:hover, .basurero-tarjeta.azul.activa { border-color: var(--azul-reciclaje); box-shadow: 0 0 20px rgba(0, 114, 206, 0.4); }
-        .basurero-tarjeta.amarillo:hover, .basurero-tarjeta.amarillo.activa { border-color: var(--amarillo-reciclaje); box-shadow: 0 0 20px rgba(255, 209, 0, 0.4); }
-        .basurero-tarjeta.gris:hover, .basurero-tarjeta.gris.activa { border-color: #505050; box-shadow: 0 0 20px rgba(255, 255, 255, 0.1); }
-
-        .basurero-cabecera {
-            padding: 30px;
-            text-align: center;
-            color: var(--fondo-oscuro);
-            font-weight: bold;
-            font-size: 1.4rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .basurero-cabecera i { font-size: 2.5rem; }
-
-        .azul .basurero-cabecera { background-color: var(--azul-reciclaje); color: white; }
-        .amarillo .basurero-cabecera { background-color: var(--amarillo-reciclaje); }
-        .gris .basurero-cabecera { background-color: var(--gris-reciclaje); color: white; }
-
-        .basurero-cuerpo {
-            padding: 30px;
-        }
-
-        .basurero-cuerpo h4 {
-            margin-bottom: 10px;
-            color: var(--blanco);
-        }
-
-        .basurero-cuerpo ul {
-            list-style: none;
-            margin-bottom: 20px;
-        }
-
-        .basurero-cuerpo ul li {
-            margin-bottom: 8px;
-            color: var(--gris-texto);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 0.95rem;
-        }
-
-        .basurero-cuerpo ul li i {
-            color: var(--verde-cyber);
-            font-size: 0.8rem;
-        }
-
-        .indicador-click {
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--verde-cyber);
-            border-top: 1px solid rgba(255,255,255,0.05);
-            padding-top: 15px;
-            font-style: italic;
-        }
-
-        /* --- SECCIÓN ENCUESTA --- */
-        .encuesta-seccion {
-            background: linear-gradient(180deg, var(--fondo-oscuro) 0%, var(--verde-oscuro) 100%);
-            text-align: center;
-            border-top: 1px solid rgba(0, 255, 102, 0.1);
-        }
-
-        .encuesta-caja {
-            max-width: 600px;
-            margin: 0 auto;
-            background-color: rgba(11, 17, 14, 0.8);
-            padding: 50px 40px;
-            border-radius: 20px;
-            border: 2px dashed var(--verde-cyber);
-        }
-
-        .encuesta-caja i {
-            font-size: 4rem;
-            color: var(--verde-cyber);
-            margin-bottom: 20px;
-        }
-
-        .encuesta-caja p {
-            color: var(--gris-texto);
-            margin-bottom: 30px;
-            font-size: 1.1rem;
-        }
-
-        .btn-encuesta {
-            background-color: transparent;
-            color: var(--verde-cyber);
-            border: 2px solid var(--verde-cyber);
-            box-shadow: none;
-        }
-
-        .btn-encuesta:hover {
-            background-color: var(--verde-cyber);
-            color: var(--fondo-oscuro);
-        }
-
-        /* --- PIE DE PÁGINA --- */
-        footer {
-            text-align: center;
-            padding: 30px;
-            background-color: #050807;
-            color: rgba(179, 197, 190, 0.5);
-            font-size: 0.9rem;
-            border-top: 1px solid rgba(0, 255, 102, 0.05);
-        }
-
-        /* --- ANIMACIONES Y RESPONSIVE --- */
-        @keyframes flotar {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-            100% { transform: translateY(0px); }
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.3rem; }
-            h2 { font-size: 1.8rem; }
-            .contenedor { padding: 40px 0; }
-            .encuesta-caja { padding: 30px 20px; }
-        }
-    
+@media (min-width: 600px) {
+    .tarjetas-contenedor {
+        flex-direction: row;
+    }
+    .tarjeta {
+        flex: 1;
+    }
+}
