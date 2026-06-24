@@ -98,18 +98,18 @@ body {
 
 .tarjeta.azul {
     background-color: #f7fbfe;
-    border-top-color: #29b6f6; 
-    color: #0277bd;
+    border-top-color: #4972fb; 
+    color: #022d8b;
 }
-.tarjeta.amarilla {
+.tarjeta.roja {
     background-color: #f9f3ec;
-    border-top-color: #d2e164;
-    color: #c8cf04;
+    border-top-color: #fc5d5d;
+    color: #c50606;
 }
-.tarjeta.verde {
+.tarjeta.negra {
     background-color: #fafafa;
-    border-top-color: #49c382; 
-    color: #0b550f;
+    border-top-color: #3e4b44; 
+    color: #060c06;
 }
 
 .tarjeta p {
